@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarthi Portfolio</title>
+  <style>
+    body {
+      font-family: 'Lucida Sans', sans-serif;
+      background-color: #fdfdfd;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #333;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .text-content {
+      max-width: 500px;
+    }
+
+    .profile-img {
+      width: 300px;
+      height: 300px;
+      border-radius: 10px;
+    }
+
+    .btn-download, .btn-hire {
+      padding: 10px 20px;
+      background-color: orange;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      margin: 10px 5px 20px 0;
+      display: inline-block;
+    }
+
+    .icon-links img {
+      width: 40px;
+      height: 40px;
+      margin: 0 10px;
+      vertical-align: middle;
+    }
+
+    .section {
+      padding: 20px 40px;
+    }
+
+    .skills-text {
+      font-size: 18px;
+      line-height: 2;
+    }
+
+    .skills-text span {
+      display: inline-block;
+      margin-right: 20px;
+      margin-bottom: 10px;
+    }
+
+    .contact-section {
+      text-align: center;
+      padding: 30px;
+      background-color: #f3f3f3;
+    }
+
+    .contact-section h2 {
+      margin-bottom: 15px;
+    }
+
+    .contact-section p {
+      font-size: 16px;
+      margin: 5px 0;
+    }
+
+    .contact-icons img {
+      width: 40px;
+      height: 40px;
+      margin: 0 10px;
+    }
+
+    hr {
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+
+    ul {
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About Me</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact Me</a>
+</nav>
+
+<!-- Home Section -->
+<div class="container" id="home">
+  <div class="text-content">
+    <h1>Hey</h1>
+    <h1>It's me Aarthi</h1>
+    <h1 style="color:orange;">Web Developer</h1>
+    <p>Passionate about creating clean, responsive, and user-friendly websites that deliver seamless digital experiences.</p>
+    <a href="aarthi.resume.pdf" class="btn-download" download>Download Resume</a>
+    <a href="#contact" class="btn-hire">Hire Me</a>
+    <div class="icon-links">
+      <a href="https://github.com/Aarthi07-V" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub"></a>
+      <a href="https://www.linkedin.com/in/aarthi-vinayagam-739a07293" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+      <a href="https://www.facebook.com/share/177maphebZ/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+      <a href="https://www.codechef.com/users/kit27csbs02" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" alt="CodeChef"></a>
+    </div>
+  </div>
+  <img src="aarthi.jpg" alt="aarthi" class="profile-img" />
+</div>
+
+<hr>
+
+<!-- About Me -->
+<div class="section" id="about">
+  <h2 style="color: blue;">About Me</h2>
+  <p>
+    Hello! I'm Aarthi, a budding web developer with a strong foundation in front-end technologies and a growing curiosity for back-end development. My journey into the world of web development began with HTML and CSS, and since then, I have been dedicated to learning, building, and exploring the digital landscape.
+  </p>
+  <p>
+    I thrive on challenges and enjoy turning creative ideas into functional websites. I have a keen interest in designing interfaces that are both aesthetically pleasing and highly usable. Apart from technical skills, I bring dedication, consistency, and a willingness to learn and adapt quickly to new technologies.
+  </p>
+  <p>
+    Outside of development, I enjoy solving algorithmic problems on platforms like CodeChef and have a growing appreciation for structured programming and data handling. I aim to build impactful solutions, grow as a developer, and be a part of projects that make a difference in the digital world.
+  </p>
+</div>
+
+<hr>
+
+<!-- Skills -->
+<div class="section" id="skills">
+  <h2 style="color: blue;">Skills</h2>
+  <p>Below are some of the technologies and tools I'm familiar with. I'm actively improving and expanding my skill set every day.</p>
+  <div class="skills-text">
+    <span>☕ Java - OOP, Classes, Interfaces</span><br>
+    <span>💻 C - Problem Solving & Logic Building</span><br>
+    <span>🗄 MySQL - Basic Queries & Data Management</span><br>
+    <span>🌐 HTML - Semantic Structure & Accessibility</span><br>
+    <span>🎨 CSS - Responsive Layouts & Styling</span><br>
+    <span>📁 Git & GitHub - Version Control</span><br>
+  </div>
+</div>
+
+<hr>
+
+<!-- Projects -->
+<div class="section" id="projects">
+  <h2 style="color: blue;">Projects</h2>
+  <p><strong>1. Food Ordering Website</strong></p>
+  <p>I created a clean, simple, and intuitive food ordering website using pure HTML and CSS. It allows users to explore menu items, place and cancel orders, and get a basic feel of a digital food service experience.</p>
+  <ul>
+    <li>Fully responsive layout compatible with mobile and desktop screens.</li>
+    <li>Interactive buttons for placing and canceling orders.</li>
+    <li>Basic payment mockup to simulate checkout process.</li>
+    <li>Clean UI designed for ease of use and navigation.</li>
+    <li>Great for learning how to structure a multi-section website.</li>
+  </ul>
+  <p>I'm currently working on adding JavaScript for cart functionality and future backend integration.</p>
+</div>
+
+<hr>
+
+<!-- Certifications -->
+<div class="section" id="certifications">
+  <h2 style="color: blue;">Certifications</h2>
+  <p>I have successfully completed the following certifications to deepen my technical foundation and practical knowledge:</p>
+  <ul>
+    <li><strong>Python Foundation – Infosys Springboard</strong><br>
+      Covered variables, loops, functions, data structures, and file handling. Built mini projects and gained hands-on coding experience in Python.</li>
+
+    <li><strong>Java Foundation – Infosys Springboard</strong><br>
+      Learned object-oriented principles like classes, inheritance, and encapsulation. Developed console-based applications to understand Java better.</li>
+
+    <li><strong>Web Development (HTML & CSS) – TechA by Infosys Springboard</strong><br>
+      Built layouts using Flexbox and Grid, styled interactive elements, and developed a responsive website from scratch.</li>
+
+    <li><strong>Problem Solving Through C Programming – NPTEL</strong><br>
+      Strengthened logical and mathematical thinking. Implemented algorithms, recursion, arrays, and memory management in C.</li>
+
+    <li><strong>Computer Networks and Internet Protocol – NPTEL</strong><br>
+      Gained knowledge of networking fundamentals including TCP/IP, IP addressing, subnetting, DNS, HTTP, and data routing principles.</li>
+  </ul>
+</div>
+
+<hr>
+
+<!-- Contact Me -->
+<div class="contact-section" id="contact">
+  <h2>📞 Contact Me</h2>
+  <p>📱 Phone: 9342700637</p>
+  <p>📧 Email: kit27.csbs02@gmail.com</p>
+  <div class="contact-icons">
+    <a href="https://www.linkedin.com/in/aarthi-vinayagam-739a07293" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+    </a>
+    <a href="https://www.facebook.com/share/177maphebZ/" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
